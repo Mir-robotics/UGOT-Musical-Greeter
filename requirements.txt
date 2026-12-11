@@ -1,0 +1,15 @@
+# Runtime dependencies for the UGOT musical greeter.
+# The robot SDK pulls in grpcio, grpcio-tools, protobuf, pillow and zeroconf.
+ugot==0.2.13
+grpcio==1.80.1
+grpcio-tools==1.80.1
+protobuf==6.33.6
+
+# Robot audio upload / conversion
+requests>=2.31
+lameenc>=1.7
+miniaudio>=1.61
+
+# Optional: local computer playback fallback on macOS/Linux.
+# Windows uses the built-in MCI player and does not need pygame.
+# pygame>=2.5

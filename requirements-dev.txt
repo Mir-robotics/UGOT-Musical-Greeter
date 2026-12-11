@@ -1,0 +1,6 @@
+# Dependencies needed to run the unit tests.
+# They deliberately exclude the robot SDK: the tests never talk to a robot.
+pytest>=8.0
+requests>=2.31
+lameenc>=1.7
+miniaudio>=1.61
